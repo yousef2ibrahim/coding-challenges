@@ -1,1 +1,5 @@
 .vs/
+*.csproj
+*.slnx
+bin/
+obj/

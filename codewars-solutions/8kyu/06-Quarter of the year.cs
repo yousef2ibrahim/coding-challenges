@@ -1,5 +1,4 @@
 ﻿
-
 // return to which quarter of the year it belongs as an integer number.
 // Note: This is C++ NOT C#
 int quarter_of(int month)
@@ -14,4 +13,6 @@ int quarter_of(int month)
         return 2;
 
     else return 1;
+
+    
 }
