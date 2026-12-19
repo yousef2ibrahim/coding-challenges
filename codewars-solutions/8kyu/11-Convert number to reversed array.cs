@@ -8,8 +8,16 @@ namespace Solution
         //  return the digits of this number within an array in reverse order.
         public static long[] Digitize(long n)
         {
-            int [] result = new int[];
             string sNum = n.ToString();
+            long[] result = new long[sNum.Length];
+            int index = 0;
+
+
+            for (int i = sNum.Length - 1; i >= 0; i--)
+            {
+                result[index] =  sNum[i] - '0';
+                index++;
+            }
 
             return result;
         }
